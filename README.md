@@ -60,4 +60,8 @@ When changing the date, keep the countdown, the calendar invite and the section 
 
 ## Deployment
 
-`npm run build` outputs a static site to `dist/`, which can be hosted on any static host (e.g. Vercel, Netlify). The build also copies `src/assets` into `dist/` so the root-relative image paths keep working.
+The site is deployed to GitHub Pages at https://taha-khaled.github.io/engagement-invitation/ by the [deploy workflow](.github/workflows/deploy.yml) on every push to `main` (it can also be run manually from the Actions tab).
+
+One-time setup: in the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
+
+The site is served from the `/engagement-invitation/` subpath, set by `base` in [vite.config.ts](vite.config.ts). If the repo is renamed or the site moves to a custom domain, update `base` to match. Import images in components rather than hardcoding `/src/...` paths so they get the correct prefix.
