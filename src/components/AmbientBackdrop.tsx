@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import BLURRED_FLORAL_SRC from '../assets/images/invitation_floral_frame_1796334874424.jpg';
 
 interface Petal {
   x: number;
@@ -29,8 +30,6 @@ const PETAL_COLORS = [
   'rgba(255, 253, 248, 0.72)', // Warm ivory
   'rgba(234, 215, 183, 0.44)', // Soft champagne
 ];
-
-const BLURRED_FLORAL_SRC = '/src/assets/images/invitation_floral_frame_1796334874424.jpg';
 
 export function AmbientBackdrop() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);

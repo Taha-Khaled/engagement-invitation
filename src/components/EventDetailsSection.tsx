@@ -3,8 +3,7 @@ import { motion } from 'motion/react';
 import { Calendar, Clock, Heart, MapPin, Sparkles, CalendarPlus } from 'lucide-react';
 import { RoyalCrestDivider } from './OrnamentalMotifs';
 import { downloadEngagementCalendarInvite } from '../utils/calendar';
-
-const VENUE_IMG_SRC = '/src/assets/images/celebration_venue_ambience_1796334874705.jpg';
+import VENUE_IMG_SRC from '../assets/images/celebration_venue_ambience_1796334874705.jpg';
 
 export function EventDetailsSection() {
   const [venueImgError, setVenueImgError] = useState(false);

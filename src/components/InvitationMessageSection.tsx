@@ -1,9 +1,8 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { GoldenCornerFrame, RoyalCrestDivider } from './OrnamentalMotifs';
-
-const STATIONERY_IMG_SRC = '/src/assets/images/invitation_floral_frame_1796334874424.jpg';
-const RINGS_IMG_SRC = '/src/assets/images/rings_golden_crest_1796334875057.jpg';
+import STATIONERY_IMG_SRC from '../assets/images/invitation_floral_frame_1796334874424.jpg';
+import RINGS_IMG_SRC from '../assets/images/rings_golden_crest_1796334875057.jpg';
 
 export function InvitationMessageSection() {
   const [stationeryError, setStationeryError] = useState(false);
