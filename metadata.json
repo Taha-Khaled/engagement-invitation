@@ -2,7 +2,5 @@
   "name": "Remix Gasser \u0026 Habiba — Engagement Celebration",
   "description": "Digital engagement invitation for Gasser \u0026 Habiba (جاسر \u0026 حبيبة) on Saturday, December 26, 2026.",
   "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
+  "majorCapabilities": []
 }
