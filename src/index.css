@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-serif-luxury: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --color-ivory-warm: #FFFDF8;
+  --color-pearl-warm: #F8F5EF;
+  --color-beige-light: #E9DFD2;
+  --color-champagne-soft: #EAD7B7;
+  --color-rose-gold: #C99A86;
+  --color-rose-gold-deep: #A4735E;
+  --color-blush-dusty: #E8C7C5;
+  --color-ink-warm: #3A2D28;
+  --color-ink-soft: #6E5A52;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    background-color: #FFFDF8;
+    color: #3A2D28;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C99A86;
+    outline-offset: 3px;
+  }
+}
+
+/* Refined restrained champagne & rose-gold foil typography */
+.text-gold-foil {
+  background: linear-gradient(
+    115deg,
+    #9C6D59 0%,
+    #C99A86 28%,
+    #DFC39D 50%,
+    #C99A86 72%,
+    #9C6D59 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 7.5s ease-in-out infinite;
+}
+
+@keyframes goldShimmer {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Bright luxury silk & sunlit champagne-ivory background */
+.luxury-ivory-canvas {
+  background:
+    radial-gradient(ellipse at 50% 15%, rgba(255, 253, 248, 0.98) 0%, rgba(248, 245, 239, 0.92) 48%, rgba(233, 223, 210, 0.88) 100%),
+    linear-gradient(180deg, #FFFDF8 0%, #F8F5EF 55%, #EFE6DA 100%);
+}
+
+/* Subtle fine woven silk texture */
+.silk-weave-overlay {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(201, 154, 134, 0.022) 0px,
+      rgba(201, 154, 134, 0.022) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(234, 215, 183, 0.03) 0px,
+      rgba(234, 215, 183, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Realistic champagne-ivory flowing silk curtain folds with rose-gold highlights */
+.curtain-silk-ivory-left {
+  background:
+    linear-gradient(180deg, rgba(168, 132, 108, 0.24) 0%, rgba(255, 253, 248, 0.05) 22%, rgba(234, 215, 183, 0.12) 78%, rgba(164, 128, 104, 0.28) 100%),
+    repeating-linear-gradient(
+      90deg,
+      #DDD0BF 0px,
+      #F2E8DA 14px,
+      #FFFDF8 28px,
+      #FBF4EA 40px,
+      #E7D6BE 54px,
+      #D2C1AD 68px,
+      #EFE3D2 84px,
+      #FFFDF9 98px,
+      #DDD0BF 116px
+    );
+  box-shadow:
+    inset -28px 0 46px rgba(148, 114, 92, 0.24),
+    12px 0 36px rgba(120, 92, 74, 0.22);
+}
+
+.curtain-silk-ivory-right {
+  background:
+    linear-gradient(180deg, rgba(168, 132, 108, 0.24) 0%, rgba(255, 253, 248, 0.05) 22%, rgba(234, 215, 183, 0.12) 78%, rgba(164, 128, 104, 0.28) 100%),
+    repeating-linear-gradient(
+      -90deg,
+      #DDD0BF 0px,
+      #F2E8DA 14px,
+      #FFFDF8 28px,
+      #FBF4EA 40px,
+      #E7D6BE 54px,
+      #D2C1AD 68px,
+      #EFE3D2 84px,
+      #FFFDF9 98px,
+      #DDD0BF 116px
+    );
+  box-shadow:
+    inset 28px 0 46px rgba(148, 114, 92, 0.24),
+    -12px 0 36px rgba(120, 92, 74, 0.22);
+}
+
+@keyframes softGlowPulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.04);
+  }
+}
+
+.animate-soft-glow {
+  animation: softGlowPulse 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .text-gold-foil,
+  .animate-soft-glow {
+    animation: none;
+  }
+}
